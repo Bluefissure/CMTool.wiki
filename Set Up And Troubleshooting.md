@@ -18,8 +18,6 @@
 
 如果将Concept Matrix重新安装到其自己的非桌面文件夹中不能解决该错误消息，请在Crystalline Means Discord服务器的 #report-a-bug 子频道中，发送您的Concept Matrix文件夹中的错误日志，并等待开发者的响应。 服务器链接：https://discord.gg/hq3DnBa。
 
-## Error Message When Starting Or Using CMTools
-
 ## CMTools要求我找到FFXIV目录
 
 首次启动CMTools时，显示该信息表示您需要查找FFXIV游戏的位置。 您应该导航到安装游戏的文件夹。 默认情况下，如果您直接从SE安装游戏，包含游戏数据的目录在`C:/Program Files (x86)/Square Enix/FINAL FANTASY XIV - A Realm Reborn`中，若在Steam上安装时则会在您的Steam库文件夹：`C:/Program Files (x86)/Steam/steamapps/common/FINAL FANTASY XIV - A Realm Reborn`
