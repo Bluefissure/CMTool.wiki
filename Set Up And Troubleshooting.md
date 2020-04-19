@@ -12,13 +12,11 @@
 
 如果CMTools启动，但是您看到的只是一个白屏，则应转到解压CMTools的文件夹，然后删除其中的所有内容，然后再从上面的链接重新下载该工具。
 
-请记住，所有保存的服装将保留在“我的文档”文件夹中，但可能会丢失您的收藏夹等。
-
-Keep in mind that all your saved outfits will be kept as they are saved in „My Documents“ folder, and other setup is saved in AppData folder.
+请记住，所有保存的服装将保留在“我的文档”文件夹中，而其他设置将保存在AppData文件夹中。
 
 ## 启动或使用CMTools时出现错误消息
 
-If that didn’t help you might have to completely clean your CMTool setup. To do that, clear your installation folder same way as before. Then navigate to `C:\Users\ {USERNAME} \AppData\Roaming\ConceptMatrix` and `C:\Users\ {USERNAME} \AppData\Local\ConceptMatrix` and delete both folders. This will lead to you losing some stuff, but it should fix the white screen problem.
+如果将Concept Matrix重新安装到其自己的非桌面文件夹中不能解决该错误消息，请在Crystalline Means Discord服务器的 #report-a-bug 子频道中，发送您的Concept Matrix文件夹中的错误日志，并等待开发者的响应。 服务器链接：https://discord.gg/hq3DnBa。
 
 ## Error Message When Starting Or Using CMTools
 

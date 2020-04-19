@@ -20,7 +20,6 @@
 * [[使用NPC和宠物作为工具人 | Using NPCs and Pets As Props]]
 * [[跨种族摆姿势 | Cross-Race Posing]]
 * [[Posing NPCs | Posing NPCs]]
-* [[Saving and loading | Saving And Loading]]
 
 ### 杂项
 
