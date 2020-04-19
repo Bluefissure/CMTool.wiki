@@ -1,0 +1,2 @@
+下载最新版的CMTools: [CMTools on GitHub](https://github.com/imchillin/CMTool/releases), [CMTools of CN](https://file.bluefissure.com/FFXIV/CMTool/)  
+加入Discord服务器寻求帮助: [Crystalline Means Discord Server]( https://discord.gg/hq3DnBa), [FFXIV MOD SERVER - CHINA]( https://discord.gg/jKPqnhk)
