@@ -16,7 +16,7 @@
 
 ## 启动或使用CMTools时出现错误消息
 
-如果将Concept Matrix重新安装到其自己的非桌面文件夹中不能解决该错误消息，请在Crystalline Means Discord服务器的 #report-a-bug 子频道中，发送您的Concept Matrix文件夹中的错误日志，并等待开发者的响应。 服务器链接：https://discord.gg/EenZwsN。
+如果将Concept Matrix重新安装到其自己的非桌面文件夹中不能解决该错误消息，请在Crystalline Means Discord服务器的 #report-a-bug 子频道中，发送您的Concept Matrix文件夹中的错误日志，并等待开发者的响应。 服务器链接：https://discord.gg/EenZwsN 。
 
 ## CMTools要求我找到FFXIV目录
 
